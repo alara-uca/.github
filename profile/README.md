@@ -1,6 +1,6 @@
 ## ¡Hola! 👋
 
-Soy Alejandro Lara Doña, profesor de [COMPLETAR: área o departamento] en la Universidad de Cádiz. **alara-uca** es mi organización para albergar el material docente de las asignaturas que imparto, principalmente de control y sistemas embebidos.
+Soy Alejandro Lara Doña, profesor del área de Ingeniería de Sistemas y Automática en la Universidad de Cádiz. **alara-uca** es mi organización para albergar el material docente de las asignaturas que imparto, principalmente de control y sistemas embebidos.
 
 ## Qué hago
 
